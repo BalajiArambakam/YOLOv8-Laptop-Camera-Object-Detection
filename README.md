@@ -149,3 +149,5 @@ cv2.destroyAllWindows()
 ```
 # output :
 <img width="771" height="592" alt="Screenshot 2026-09-05 213601" src="https://github.com/user-attachments/assets/ef10050f-b6f2-4a55-abef-d33b02bdeb87" />
+# Result :
+Hence proved.
